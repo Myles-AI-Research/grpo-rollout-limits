@@ -26,4 +26,4 @@ For offline use, populate the TeX cache once and save the exact style beside `pa
 
 ## Comparing editions
 
-[paper.txt](paper.txt) is the unchanged v1.3 input for the former renderer. The [v1.3 release](https://github.com/Myles-Li/grpo-rollout-limits/releases/tag/v1.3) preserves that renderer and its PDF. In v1.4 the 16 numbered citation groups become 19 author–year entries. Groups 11 and 16 each cited multiple works. The manuscript retains equations (1)–(20), Theorems 1–4, Proposition 5 and Appendix A. The original data table is now Table 1. The verification disclosure precedes the references.
+[paper.txt](paper.txt) is the unchanged v1.3 input for the former renderer. The [v1.3 release](https://github.com/Myles-AI-Research/grpo-rollout-limits/releases/tag/v1.3) preserves that renderer and its PDF. In v1.4 the 16 numbered citation groups become 19 author–year entries. Groups 11 and 16 each cited multiple works. The manuscript retains equations (1)–(20), Theorems 1–4, Proposition 5 and Appendix A. The original data table is now Table 1. The verification disclosure precedes the references.
