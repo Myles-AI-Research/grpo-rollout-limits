@@ -91,6 +91,6 @@ python -B experiment/ar_analyze.py
 
 ## Use and attribution
 
-Repository v1.4, December 2026. The [original research draft v1](https://github.com/Myles-Li/grpo-rollout-limits/tree/c09045acdec8b2d35429ce6429b9efdf389bb50f) predates the separate training supplement. Work developed with substantial AI assistance from OpenAI Codex. It has not undergone independent peer review. Reuse the project title, version, original source URL when available, applicable notices and an indication of changes. Cite the earlier work directly for its results.
+Repository v1.4, December 2026. The [original research draft v1](https://github.com/Myles-AI-Research/grpo-rollout-limits/tree/c09045acdec8b2d35429ce6429b9efdf389bb50f) predates the separate training supplement. Work developed with substantial AI assistance from OpenAI Codex. It has not undergone independent peer review. Reuse the project title, version, original source URL when available, applicable notices and an indication of changes. Cite the earlier work directly for its results.
 
 Original Python and Lean source files are under [MIT](LICENSE). The typesetting helpers also carry the [template contributors’ MIT notice](STYLE-LICENSE). The paper, original documentation and explanatory tables are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [NOTICE](NOTICE.md) for scope and exceptions, including third-party fonts and dependencies.
