@@ -1,5 +1,7 @@
 # Rollout limits for binary GRPO
 
+[简体中文](README.zh.md)
+
 When a model tries fewer answers per question, the same budget covers more questions. A hard question can then lose its only correct answer, leaving no contrast to learn from. How much can we cut while keeping the average update for each difficulty and limiting the extra noise?
 
 The [paper](paper.pdf) goes beyond describing the expected binary GRPO update. It gives matching bounds on the number of answers that can be saved by choosing group sizes before seeing any answers. The key constraint is the maximum weight a single group can receive. The bounds cover a frozen policy, independent responses, binary rewards and a sequence-level update using population standard deviation. See [Lean proof coverage](VERIFY.md), the [general construction](recipe.py) and [finite certificates](check.py).
